@@ -25,7 +25,7 @@ dependencies = ['numpy', 'scipy', 'scikit-learn',]
 
 [project.optional-dependencies]
 test = ['pytest', 'coverage[toml]', 'scipy>=1.7.0']
-doc = ['sphinx', 'furo', 'myst_parser']
+doc = ['sphinx', 'furo', 'myst_parser', 'sphinx-sitemap>=2.8']
 
 [tool.setuptools]
 zip-safe = false

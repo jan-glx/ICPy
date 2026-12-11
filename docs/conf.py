@@ -28,6 +28,7 @@ extensions = [
 	'myst_parser',
 	'sphinx.ext.napoleon', # for numpy/google style docstrings
 	'sphinx.ext.githubpages', # adds .nojekyll file
+	'sphinx_sitemap',
 ]
 
 templates_path = ['_templates']
@@ -40,3 +41,8 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
 html_theme = 'furo'
 html_static_path = ['_static']
+
+# Sitemap and canonical URLs
+html_baseurl = 'https://jan.gleixner.xyz/ICPy/'
+sitemap_url_scheme = '{link}'
+sitemap_excludes = ['search.html', 'genindex.html', 'py-modindex.html', '_modules/*']
